@@ -1,0 +1,142 @@
+/* Main page colours and font */
+body {
+    background-color: #f4f0fa;
+    color: #252033;
+    font-family: 'Poppins', Arial, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Website heading */
+header {
+    background-color: #352354;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+/* Navigation menu */
+nav {
+    background-color: #241738;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin: 5px 12px;
+    padding: 5px;
+}
+
+/* Highlight links when using a mouse or keyboard */
+nav a:hover,
+nav a:focus {
+    background-color: #62418c;
+    text-decoration: underline;
+}
+
+/* Keep the content centred */
+main {
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+
+/* Give each section a white background */
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 1px solid #d8cee5;
+    border-radius: 8px;
+}
+
+/* Section headings */
+h2 {
+    color: #513078;
+    margin-top: 0;
+}
+
+h3 {
+    color: #352354;
+}
+
+/* Homepage sections */
+#new-releases {
+    border-top: 5px solid #70469c;
+}
+
+#popular-series {
+    background-color: #e9e0f3;
+    border-left: 5px solid #70469c;
+}
+
+/* Make images fit smaller screens */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 8px;
+}
+
+/* Space out list items */
+li {
+    margin-bottom: 12px;
+}
+
+/* Links inside the main content */
+main a {
+    color: #513078;
+}
+
+main a:hover {
+    color: #352354;
+}
+
+/* Website footer */
+footer {
+    background-color: #352354;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer a {
+    color: white;
+}
+
+/* Small changes for phone screens */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+}
+/* class selector for the welcome section */
+.welcome{
+    background-color: #e9e0f3
+
+}
+/* Background image on the homepage */
+.home {
+    background-image: url("../images/nexus-world.svg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
