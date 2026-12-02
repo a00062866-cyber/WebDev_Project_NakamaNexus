@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+
+    <!-- Links the external CSS file -->
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+    <h1>Contact Us</h1>
+
+    <!-- Navigation between webpages -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- Contact form -->
+    <form id="contactForm">
+
+        <!-- Full name input, required prevents empty input -->
+        <label for="fullName">Full Name:</label>
+        <input type="text" id="fullName" required>
+
+        <!-- Email input with built-in email validation -->
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" required>
+
+        <!-- Dropdown for preferred contact method -->
+        <label for="method">Preferred Contact Method:</label>
+        <select id="method" required>
+            <option value="">Select a method</option>
+            <option value="email">Email</option>
+            <option value="phone">Phone</option>
+            <option value="none">None</option>
+        </select>
+
+        <!-- Allows the user to enter a longer message -->
+        <label for="message">Message:</label>
+        <textarea id="message" required></textarea>
+
+        <!-- Button used to submit the form -->
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <!-- Links the external JavaScript file -->
+    <script src="contact.js"></script>
+
+</body>
+</html>
